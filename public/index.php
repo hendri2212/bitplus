@@ -1,0 +1,13 @@
+<?php 
+ini_set('display_errors', 1);
+ini_set('display_startup_errors', 1);
+error_reporting(E_ALL);
+require_once __DIR__ . "/../bootstrap/app.php";
+
+use App\App\Router;
+use App\Controller\PdamController;
+
+// Router::add('GET', '/', PdamController::class, 'cek_tagihan', []);
+Router::add('GET', '/pdam/cek_tagihan', PdamController::class, 'cek_tagihan', []);
+
+Router::run();
